@@ -171,10 +171,13 @@
 		}
   	},
 	"nutritionPropsByType": {
-        "@*-(partbaked|driedpartbaked)": { "foodcategory": "Protein", "satiety": 90 },
-        "@*-(cooked|driedcooked)": { "foodcategory": "Protein", "satiety": 100 },
-        "@*-(charred|driedcharred)": { "foodcategory": "Protein", "satiety": 80 },
-        "*-cured": { "foodcategory": "Protein", "satiety": 75 }
+      "*-partbaked": { "saturation": 90, "foodcategory": "Protein"},
+      "*-cooked": { "saturation": 100, "foodcategory": "Protein"},
+      "*-charred": { "saturation": 80, "foodcategory": "Protein"},
+      "*-driedpartbaked": { "saturation": 90, "health": 0.5, "foodcategory": "Protein"},
+      "*-driedcooked": { "saturation": 100, "health": 0.5, "foodcategory": "Protein"},
+      "*-driedcharred": { "saturation": 80, "health": 0.5, "foodcategory": "Protein"},
+      "*-cured": { "saturation": 75, "foodcategory": "Protein"}
 	},
 	"creativeinventory": { "general": ["*"], "items": ["*"], "expandedfoods": ["*"] },
 	"transitionablePropsByType": {
