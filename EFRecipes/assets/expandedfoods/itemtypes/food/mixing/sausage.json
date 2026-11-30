@@ -14,6 +14,9 @@
           "extraSections": [{ "title": "expandedfoods:item-handbooktitle-sausage", "text": "expandedfoods:item-handbooktext-sausage" }]
         },
 		"meathookable": true,
+        "meatHookShapeLoc": "expandedfoods:shapes/item/food/meat/meathook/sausagelink.json",
+        "meatHookStackSize": 4,
+        "meatHookBulkMoveCount": 4,
 		"meatHookTransform": {
   			"translation": { "x": 0.01, "y": -1.27, "z": -0.04 },
   			"rotation": { "x": 0, "y": 0, "z": 0 },
@@ -167,17 +170,11 @@
     		"cured": {"base": "game:item/food/meat/cured" }
 		}
   	},
-	"nutritionProps": {
-		"foodcategory": "Protein",
-		"satietyByType": {
-			"*-partbaked": 90,
-			"*-cooked": 100,
-			"*-charred": 80,
-			"*-driedpartbaked": 90,
-			"*-driedcooked": 100,
-			"*-driedcharred": 80,
-			"*-cured": 75
-		}
+	"nutritionPropsByType": {
+        "@*-(partbaked|driedpartbaked)": { "foodcategory": "Protein", "satiety": 90 },
+        "@*-(cooked|driedcooked)": { "foodcategory": "Protein", "satiety": 100 },
+        "@*-(charred|driedcharred)": { "foodcategory": "Protein", "satiety": 80 },
+        "*-cured": { "foodcategory": "Protein", "satiety": 75 }
 	},
 	"creativeinventory": { "general": ["*"], "items": ["*"], "expandedfoods": ["*"] },
 	"transitionablePropsByType": {

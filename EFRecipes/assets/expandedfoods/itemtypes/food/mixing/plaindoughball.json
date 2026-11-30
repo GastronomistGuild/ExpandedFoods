@@ -138,13 +138,10 @@
 	},
 	"creativeinventory": { "general": ["*"], "items": ["*"], "expandedfoods": ["*"] },
 	"materialDensity": 200,
-	"nutritionProps": {
-		"foodcategory": "Grain",
-		"satietyByType": {
-			"*-partbaked": 145,
-			"*-bread": 160,
-			"*-charred": 130
-		}
+	"nutritionPropsByType": {
+        "*-partbaked": { "satiety": 145, "foodcategory": "Grain"},
+        "*-bread": { "satiety": 160, "foodcategory": "Grain"},
+        "*-charred": { "satiety": 130, "foodcategory": "Grain"},
 	},
 	"combustiblePropsByType": {
 		"@*-(dough|partbaked|bread)": {
