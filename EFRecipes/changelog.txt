@@ -138,11 +138,13 @@ EF: Preserves Module begins...
 - Liquid text standardized to match vanilla - DONE!!!
 - Meat hook transforms updated again; some items can be hung multiple times from a single hook
 - Cheddar/blue cheese pies added to more toppings (whoops!) - DONE!!!
-- Pie texts fully updated
+- Pie texts fully updated - DONE!!!
 - Sausage & soft dough fixed so raw/curing sausage & dough is not edible - DONE!!!
 - Liquid perish timers reviewed and made actually normal
 - Dumplings in soup reduced from 3 slots to 2 - DONE!!!
 - Roasted grains removed from meat & veggie stew - DONE!!!
+- Unnecessary (ie. typo) pies removed; seeds can properly go into meatnut pies - DONE!!!
+- Mystery pie texture added as a fallback (thanks to Fuego Fish!)
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
