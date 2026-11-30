@@ -142,7 +142,7 @@ EF: Preserves Module begins...
 - Sausage (and other expanded foods) fixed so raw/curing sausage is not edible
 - Liquid perish timers reviewed and made actually normal
 - Dumplings in soup reduced from 3 slots to 2 - DONE!!!
-- Roasted grains removed from stew/soup
+- Roasted grains removed from meat & veggie stew - DONE!!!
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
