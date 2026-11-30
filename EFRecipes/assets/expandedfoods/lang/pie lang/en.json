@@ -1134,11 +1134,10 @@
     "pie-single-expandedfoods:soulstormbrew-refinedslop-perfect": "Soulstorm slop pie",
     "pie-single-expandedfoods:soulstormbrew-refinedslop-charred": "Soulstorm slop pie (charred)",
   
-    "pie-mixed-soulstormbrew-slop-raw": "Soulstorm slop pie (raw)",
-    "pie-mixed-soulstormbrew-slop-partbaked": "Soulstorm slop pie (part-baked)",
-    "pie-mixed-soulstormbrew-slop-perfect": "Soulstorm slop pie",
-    "pie-mixed-soulstormbrew-slop-charred": "Soulstorm slop pie (charred)",
-
+    "game:pie-mixed-soulstormbrew-raw": "Soulstorm slop pie (raw)",
+    "game:pie-mixed-soulstormbrew-partbaked": "Soulstorm slop pie (part-baked)",
+    "game:pie-mixed-soulstormbrew-perfect": "Soulstorm slop pie",
+    "game:pie-mixed-soulstormbrew-charred": "Soulstorm slop pie (charred)",
 
   //Seaweed Pies
     "pie-single-expandedfoods:driedseaweed-edible-raw": "Seaweed pie (raw)",
@@ -5148,4 +5147,5 @@
     "game:pie-mixed-unknown-partbaked": "Mystery pie (part-baked)",
     "game:pie-mixed-unknown-perfect": "Mystery pie",
     "game:pie-mixed-unknown-charred": "Mystery pie (charred)"
+  
 }
