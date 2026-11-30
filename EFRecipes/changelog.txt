@@ -126,7 +126,6 @@ MISC:
 - Soybean textures/shapes updated
 - Primitive survival patches reviewed
 - use the new 'NutritionPropertiesPerLitreInMeal' stuff
-- Healing over time implemented for all items
 - Soulstorm Brew makes you psychedelic now?
 - Items can go into crocks? New labels for everything?
 - Pickled cabbage transform reviewed
@@ -139,6 +138,11 @@ EF: Preserves Module begins...
 - Liquid text standardized to match vanilla - DONE!!!
 - Meat hook transforms updated again; some items can be hung multiple times from a single hook
 - Cheddar/blue cheese pies added to more toppings (whoops!) - DONE!!!
+- Pie texts fully updated
+- Sausage (and other expanded foods) fixed so raw/curing sausage is not edible
+- Liquid perish timers reviewed and made actually normal
+- Dumplings in soup reduced from 3 slots to 2 - DONE!!!
+- Roasted grains removed from stew/soup
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
