@@ -144,7 +144,8 @@ EF: Preserves Module begins...
 - Dumplings in soup reduced from 3 slots to 2 - DONE!!!
 - Roasted grains removed from meat & veggie stew - DONE!!!
 - Unnecessary (ie. typo) pies removed; seeds can properly go into meatnut pies - DONE!!!
-- Mystery pie texture added as a fallback (thanks to Fuego Fish!)
+- Mystery pie texture added as a fallback (thanks to Fuego Fish!) - DONE!!!
+- Mixed soulstorm brew pie added - DONE!!!
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
