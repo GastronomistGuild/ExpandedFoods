@@ -1484,6 +1484,12 @@
     "game:pie-mixed-bluequiche-perfect": "Blue cheese quiche",
     "game:pie-mixed-bluequiche-charred": "Blue cheese quiche (charred)",
 
+  "game:pie-mixed-bluewalnut-raw": "Blue cheese/walnut pie (raw)",
+  "game:pie-mixed-bluewalnut-partbaked": "Blue cheese/walnut pie (part-baked)",
+  "game:pie-mixed-bluewalnut-perfect": "Blue cheese/walnut pie",
+  "game:pie-mixed-bluewalnut-charred": "Blue cheese/walnut pie (charred)",
+
+
   //Mixed 2 Ingredient Pies - Dairy: Cheddar cheese-specific
     "game:pie-mixed-cheddarapple-raw": "Cheddar cheese/apple pie (raw)",
     "game:pie-mixed-cheddarapple-partbaked": "Cheddar cheese/apple pie (part-baked)",
@@ -1755,6 +1761,12 @@
     "game:pie-mixed-cheddarquiche-perfect": "Cheddar quiche",
     "game:pie-mixed-cheddarquiche-charred": "Cheddar quiche (charred)",
 
+    "game:pie-mixed-cheddarwalnut-raw": "Cheddar cheese/walnut pie (raw)",
+    "game:pie-mixed-cheddarwalnut-partbaked": "Cheddar cheese/walnut pie (part-baked)",
+    "game:pie-mixed-cheddarwalnut-perfect": "Cheddar cheese/walnut pie",
+    "game:pie-mixed-cheddarwalnut-charred": "Cheddar cheese/walnut pie (charred)",
+
+  
   //Mixed 2 Ingredient Pies - Dairy: Cottage cheese-specific
     "game:pie-mixed-cottageapple-raw": "Cottage cheese/apple pie (raw)",
     "game:pie-mixed-cottageapple-partbaked": "Cottage cheese/apple pie (part-baked)",
@@ -2026,6 +2038,11 @@
     "game:pie-mixed-cottagequiche-perfect": "Cottage cheese quiche",
     "game:pie-mixed-cottagequiche-charred": "Cottage cheese quiche (charred)",
 
+    "game:pie-mixed-cottagewalnut-raw": "Cottage cheese/walnut pie (raw)",
+    "game:pie-mixed-cottagewalnut-partbaked": "Cottage cheese/walnut pie (part-baked)",
+    "game:pie-mixed-cottagewalnut-perfect": "Cottage cheese/walnut pie",
+    "game:pie-mixed-cottagewalnut-charred": "Cottage cheese/walnut pie (charred)",
+  
   //Mixed 2 Ingredient Pies - Nuts: Peanut-specific
     "game:pie-mixed-bellpepperpeanut-raw": "Peanut/bell pepper pie (raw)",
     "game:pie-mixed-bellpepperpeanut-partbaked": "Peanut/bell pepper pie (part-baked)",
@@ -5124,5 +5141,11 @@
     "game:pie-mixed-vegetablenut-raw": "Nutty vegetable pie (raw)",
     "game:pie-mixed-vegetablenut-partbaked": "Nutty vegetable pie (part-baked)",
     "game:pie-mixed-vegetablenut-perfect": "Nutty vegetable pie",
-    "game:pie-mixed-vegetablenut-charred": "Nutty vegetable pie (charred)"
+    "game:pie-mixed-vegetablenut-charred": "Nutty vegetable pie (charred)",
+  
+  //????? Pies
+    "game:pie-mixed-unknown-raw": "Mystery pie (raw)",
+    "game:pie-mixed-unknown-partbaked": "Mystery pie (part-baked)",
+    "game:pie-mixed-unknown-perfect": "Mystery pie",
+    "game:pie-mixed-unknown-charred": "Mystery pie (charred)"
 }
