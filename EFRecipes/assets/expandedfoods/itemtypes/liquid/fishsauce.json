@@ -70,8 +70,8 @@
 	"materialDensity": 200,
 	"transitionableProps": [{
     		"type": "Perish",
-    		"freshHours": { "avg": 1296 },
-    		"transitionHours": { "avg": 648 },
+    		"freshHours": { "avg": 432 },
+    		"transitionHours": { "avg": 216 },
     		"transitionedStack": { "type": "item", "code": "game:rot" },
 			"transitionRatio": 0.002
   	}],

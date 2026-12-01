@@ -70,8 +70,8 @@
 	"transitionablePropsByType": {
 		"*-edible": [{
     			"type": "Perish",
-    			"freshHours": { "avg": 768 },
-    			"transitionHours": { "avg": 192 },
+    			"freshHours": { "avg": 240 },
+    			"transitionHours": { "avg": 60 },
     			"transitionedStack": { "type": "item", "code": "game:rot" },
 				"transitionRatio": 0.002
   		}],

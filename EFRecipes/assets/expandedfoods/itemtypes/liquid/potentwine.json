@@ -82,15 +82,15 @@
 	},
 	"transitionableProps": [{
     		"type": "Perish",
-    		"freshHours": { "avg": 6720 },
-    		"transitionHours": { "avg": 288 },
+    		"freshHours": { "avg": 1944 },
+    		"transitionHours": { "avg": 120 },
     		"transitionedStack": { "type": "item", "code": "game:vinegarportion" },
 			"transitionRatio": 0.005
   	},
 	{
     		"type": "Cure",
-    		"freshHours": { "avg": 6720 },
-    		"transitionHours": { "avg": 2016 },
+    		"freshHours": { "avg": 1944 },
+    		"transitionHours": { "avg": 576 },
     		"transitionedStack": { "type": "item", "code": "expandedfoods:potentwineportion-{fruit}" },
     		"transitionRatio": 1
   	}],

@@ -5,8 +5,8 @@
     "value": [
       {
         "type": "Cure",
-        "freshHours": { "avg": 6720 },
-        "transitionHours": { "avg": 2016 },
+        "freshHours": { "avg": 1944 },
+        "transitionHours": { "avg": 576 },
         "transitionedStack": { "type": "item", "code": "expandedfoods:strongspiritportion-{fruit}" },
         "transitionRatio": 1
       }

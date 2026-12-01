@@ -103,8 +103,8 @@
 	"transitionablePropsByType": {
 		"*":[{
     			"type": "Perish",
-				"freshHours": { "avg": 648 },
-				"transitionHours": { "avg": 108 },
+				"freshHours": { "avg": 168 },
+				"transitionHours": { "avg": 72 },
     			"transitionedStack": { "type": "item", "code": "game:rot" },
 				"transitionRatio": 0.005
   		}]

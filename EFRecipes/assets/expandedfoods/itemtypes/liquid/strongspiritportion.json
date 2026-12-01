@@ -55,8 +55,8 @@
 	},
 	"transitionableProps": [{
     	"type": "Cure",
-    	"freshHours": { "avg": 13440 },
-    	"transitionHours": { "avg": 4032 },
+    	"freshHours": { "avg": 3888 },
+    	"transitionHours": { "avg": 1152 },
     	"transitionedStack": { "type": "item", "code": "expandedfoods:potentspiritportion-{type}" },
     	"transitionRatio": 1
   	}],
