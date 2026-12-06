@@ -141,12 +141,14 @@ EF: Preserves Module begins...
 - Pie texts fully updated - DONE!!!
 - Sausage & soft dough fixed so raw/curing sausage & dough is not edible - DONE!!!
 - Liquid perish/cure timers (broth, dressing, fish sauce, food oil, fruit syrup, cider/wine/spirits, soy milk, soy sauce) reviewed and made actually normal - DONE!!!
-- Sausage fixed so cheese is registered properly
 - Dumplings in soup reduced from 3 slots to 2 - DONE!!!
 - Roasted grains removed from meat & veggie stew - DONE!!!
 - Unnecessary (ie. typo) pies removed; seeds can properly go into meatnut pies - DONE!!!
 - Mystery pie texture added as a fallback (thanks to Fuego Fish!) - DONE!!!
 - Mixed soulstorm brew pie added - DONE!!!
+- Raspberry wine can be used in stews
+- Seaweed given new shape?
+- Meal lang strings updated to fix typos and add missing strings - DONE!!!
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
