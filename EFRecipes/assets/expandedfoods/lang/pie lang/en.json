@@ -776,10 +776,10 @@
     "pie-single-expandedfoods:choppedmushroom-lobster-perfect": "Lobster pie",
     "pie-single-expandedfoods:choppedmushroom-lobster-charred": "Lobster pie (charred)",
   
-    "pie-single-expandedfoods:choppedmushroom-livermushroom-raw": "Livermushroom pie (raw)",
-    "pie-single-expandedfoods:choppedmushroom-livermushroom-partbaked": "Livermushroom pie (part-baked)",
-    "pie-single-expandedfoods:choppedmushroom-livermushroom-perfect": "Livermushroom pie",
-    "pie-single-expandedfoods:choppedmushroom-livermushroom-charred": "Livermushroom pie (charred)",
+    "pie-single-expandedfoods:choppedmushroom-livermushroom-raw": "Tapir's liver pie (raw)",
+    "pie-single-expandedfoods:choppedmushroom-livermushroom-partbaked": "Tapir's liver pie (part-baked)",
+    "pie-single-expandedfoods:choppedmushroom-livermushroom-perfect": "Tapir's liver pie",
+    "pie-single-expandedfoods:choppedmushroom-livermushroom-charred": "Tapir's liver pie (charred)",
   
     "pie-single-expandedfoods:choppedmushroom-orangeoakbolete-raw": "Orange oak bolete pie (raw)",
     "pie-single-expandedfoods:choppedmushroom-orangeoakbolete-partbaked": "Orange oak bolete pie (part-baked)",
@@ -1001,10 +1001,10 @@
     "game:pie-single-mushroom-lobster-normal-perfect": "Lobster pie",
     "game:pie-single-mushroom-lobster-normal-charred": "Lobster pie (charred)",
   
-    "game:pie-single-mushroom-livermushroom-normal-raw": "Livermushroom pie (raw)",
-    "game:pie-single-mushroom-livermushroom-normal-partbaked": "Livermushroom pie (part-baked)",
-    "game:pie-single-mushroom-livermushroom-normal-perfect": "Livermushroom pie",
-    "game:pie-single-mushroom-livermushroom-normal-charred": "Livermushroom pie (charred)",
+    "game:pie-single-mushroom-livermushroom-normal-raw": "Tapir's liver pie (raw)",
+    "game:pie-single-mushroom-livermushroom-normal-partbaked": "Tapir's liver pie (part-baked)",
+    "game:pie-single-mushroom-livermushroom-normal-perfect": "Tapir's liver pie",
+    "game:pie-single-mushroom-livermushroom-normal-charred": "Tapir's liver pie (charred)",
   
     "game:pie-single-mushroom-orangeoakbolete-normal-raw": "Orange oak bolete pie (raw)",
     "game:pie-single-mushroom-orangeoakbolete-normal-partbaked": "Orange oak bolete pie (part-baked)",

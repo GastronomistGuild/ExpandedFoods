@@ -149,6 +149,7 @@ EF: Preserves Module begins...
 - Raspberry wine can be used in stews
 - Seaweed given new shape?
 - Meal lang strings updated to fix typos and add missing strings - DONE!!!
+- Livermushroom text updated to tapir's liver - DONE!!!
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
