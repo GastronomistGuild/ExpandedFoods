@@ -3741,6 +3741,9 @@
     "game:handbook-mealingredient-friedfood": "fried food",
     "game:handbook-mealingredient-yogurt": "yogurt",
     "game:handbook-mealingredient-fruitcandy": "candied fruit",
+    "game:handbook-mealingredient-mushroom": "mushrooms",
+    "game:handbook-mealingredient-soy": "soybeans",
+    "game:handbook-mealingredient-pastaextra": "pasta",
 
     "game:tabname-expandedfoods": "Expanded Foods",
 
