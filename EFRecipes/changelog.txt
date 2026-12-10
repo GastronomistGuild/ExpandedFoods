@@ -147,7 +147,7 @@ EF: Preserves Module begins...
 - Unnecessary (ie. typo) pies removed; seeds can properly go into meatnut pies - DONE!!!
 - Mystery pie texture added as a fallback (thanks to Fuego Fish!) - DONE!!!
 - Mixed soulstorm brew pie added - DONE!!!
-- Raspberry wine can be used in stews
+- All fruit alcohols can be used in stews - DONE!!!
 - Seaweed given new shape?
 - Meal lang strings updated to fix typos and add missing strings - DONE!!!
 - Livermushroom text updated to tapir's liver - DONE!!!
