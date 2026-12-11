@@ -152,6 +152,7 @@ EF: Preserves Module begins...
 - Meal lang strings updated to fix typos and add missing strings - DONE!!!
 - Livermushroom text updated to tapir's liver - DONE!!!
 - Meal lang strings for EF Meals Module finalized - DONE!!!
+- Sausage shapes slightly re-oriented - DONE!!!
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
