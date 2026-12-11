@@ -14,14 +14,12 @@
           "extraSections": [{ "title": "expandedfoods:item-handbooktitle-sausage", "text": "expandedfoods:item-handbooktext-sausage" }]
         },
 		"meathookable": true,
-        "meatHookShapeLoc": "expandedfoods:shapes/item/food/meat/meathook/sausagelink.json",
-        "meatHookStackSize": 4,
-        "meatHookBulkMoveCount": 4,
+        "meatHookShapeLoc": "expandedfoods:shapes/item/meathook/sausagelink.json",
+        "meatHookStackSize": 6,
+        "meatHookBulkMoveCount": 2,
 		"meatHookTransform": {
-  			"translation": { "x": 0.01, "y": -1.27, "z": -0.04 },
-  			"rotation": { "x": 0, "y": 0, "z": 0 },
-  			"origin": { "x": 0.5, "y": 0, "z": 0.5 },
-  			"scale": 0.75
+            "translation": { "x": -0.0425, "y": -1.255, "z": -0 },
+            "origin": { "x": 0.5, "y": 0, "z": 0.5 }
 		},
     	"expandedNutritionPropsByType": {
 			"@*-(raw|curing)": {
@@ -256,10 +254,9 @@
 	},
 	"materialDensity": 600,
 	"guiTransform": {
-		"translation": { "x": -4, "y": 0, "z": 0 },
-		"rotation": { "x": -37, "y": 150, "z": -180 },
-		"origin": { "x": 0.26, "y": 0.24, "z": 0.65 },
-		"scale": 2
+        "rotation": { "x": -37, "y": 150, "z": -180 },
+        "origin": { "x": 0.37, "y": 0.28, "z": 0.65 },
+        "scale": 2
 	},
 	"tpHandTransform": {
 		"translation": { "x": -0.1, "y": -0.8, "z": -0.6 },
