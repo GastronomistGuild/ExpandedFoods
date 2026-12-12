@@ -11,12 +11,16 @@
 		"shelvable": true,
 		"handbook": { "groupBy": [ "sausagesnake-*" ] },
 		"meathookable": true,
-		"meatHookTransform": {
-  			"translation": { "x": 0.01, "y": -1.27, "z": -0.04 },
-  			"rotation": { "x": 0, "y": 0, "z": 0 },
-  			"origin": { "x": 0.5, "y": 0, "z": 0.5 },
-  			"scale": 0.75
-		},
+        "meatHookShapeLocByType": {
+          "*-normal-*": "expandedfoods:shapes/item/meathook/sausagelink-poultry.json",
+          "*-cheese-*": "expandedfoods:shapes/item/meathook/sausagelink-poultry.json"
+        },
+        "meatHookStackSize": 6,
+        "meatHookBulkMoveCount": 2,
+        "meatHookTransform": {
+          "translation": { "x": -0, "y": -1.485, "z": -0.025 },
+          "origin": { "x": 0.5, "y": 0, "z": 0.5 }
+        },
     	"expandedNutritionProps": {
 			"expandedfoods:snakenugget-raw": {"saturation": 150, "foodcategory": "Protein"},
 			"game:fat-rendered": {"saturation": 200, "foodcategory": "Protein"},
@@ -239,10 +243,9 @@
 	},
 	"materialDensity": 600,
 	"guiTransform": {
-		"translation": { "x": -4, "y": 0, "z": 0 },
-		"rotation": { "x": -37, "y": 150, "z": -180 },
-		"origin": { "x": 0.26, "y": 0.24, "z": 0.65 },
-		"scale": 2
+        "rotation": { "x": -37, "y": 150, "z": -180 },
+        "origin": { "x": 0.37, "y": 0.28, "z": 0.65 },
+        "scale": 2
 	},
 	"tpHandTransform": {
 		"translation": { "x": -0.1, "y": -0.8, "z": -0.6 },

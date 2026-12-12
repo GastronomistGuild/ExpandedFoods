@@ -14,11 +14,18 @@
           "extraSections": [{ "title": "expandedfoods:item-handbooktitle-sausage", "text": "expandedfoods:item-handbooktext-sausage" }]
         },
 		"meathookable": true,
-        "meatHookShapeLoc": "expandedfoods:shapes/item/meathook/sausagelink.json",
+        "meatHookShapeLocByType": {
+          "*-bushmeat-*": "expandedfoods:shapes/item/meathook/sausagelink-bushmeat.json",
+          "*-bushmeatcheese-*": "expandedfoods:shapes/item/meathook/sausagelink-bushmeat.json",
+          "*-poultry-*": "expandedfoods:shapes/item/meathook/sausagelink-poultry.json",
+          "*-poultrycheese-*": "expandedfoods:shapes/item/meathook/sausagelink-poultry.json",
+          "*-redmeat-*": "expandedfoods:shapes/item/meathook/sausagelink-redmeat.json",
+          "*-redmeatcheese-*": "expandedfoods:shapes/item/meathook/sausagelink-redmeat.json"
+        },
         "meatHookStackSize": 6,
         "meatHookBulkMoveCount": 2,
 		"meatHookTransform": {
-            "translation": { "x": -0.0425, "y": -1.255, "z": -0 },
+            "translation": { "x": -0, "y": -1.485, "z": -0.025 },
             "origin": { "x": 0.5, "y": 0, "z": 0.5 }
 		},
     	"expandedNutritionPropsByType": {
