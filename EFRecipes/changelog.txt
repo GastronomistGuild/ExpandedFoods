@@ -131,29 +131,31 @@ MISC:
 - Pickled cabbage transform reviewed
 - Aged spirit/cider text and visuals revised and updated
 
-2.0.0-dev.19
+2.0.0-dev.20
 EF: Preserves Module begins...
-- Dependency updated to A Culinary Artillery 2.0.0-dev.33 - DONE!!!
-- Cooking 104 updated to show soy milk is protein and not dairy - DONE!!!
-- Aged sake & rice whiskey text fixed - DONE!!!
-- Liquid text standardized to match vanilla - DONE!!!
-- Multiple items can be hung from meat hooks (currently includes sausages and seaweed) - DONE!!!
-- Meat hook transforms updated again - DONE!!!
-- Cheddar/blue cheese pies added to more toppings (whoops!) - DONE!!!
-- Pie texts fully updated - DONE!!!
-- Sausage & soft dough fixed so raw/curing sausage & dough is not edible - DONE!!!
-- Liquid perish/cure timers (broth, dressing, fish sauce, food oil, fruit syrup, cider/wine/spirits, soy milk, soy sauce) reviewed and made actually normal - DONE!!!
-- Dumplings in soup reduced from 3 slots to 2 - DONE!!!
-- Roasted grains removed from meat & veggie stew - DONE!!!
-- Unnecessary (ie. typo) pies removed; seeds can properly go into meatnut pies - DONE!!!
-- Mystery pie texture added as a fallback (thanks to Fuego Fish!) - DONE!!!
-- Mixed soulstorm brew pie added - DONE!!!
-- All fruit alcohols can be used in stews - DONE!!!
 - Seaweed given new shape?
-- Meal lang strings updated to fix typos and add missing strings - DONE!!!
-- Livermushroom text updated to tapir's liver - DONE!!!
-- Meal lang strings for EF Meals Module finalized - DONE!!!
-- Sausage shapes slightly re-oriented - DONE!!!
+
+2.0.0-dev.19
+- Dependency updated to A Culinary Artillery 2.0.0-dev.33
+- Cooking 104 updated to show soy milk is protein and not dairy
+- Aged sake & rice whiskey text fixed
+- Liquid text standardized to match vanilla
+- Multiple items can be hung from meat hooks (currently includes sausages and seaweed)
+- Meat hook transforms updated again
+- Cheddar/blue cheese pies added to more toppings (whoops!)
+- Pie texts fully updated
+- Sausage & soft dough fixed so raw/curing sausage & dough is not edible
+- Liquid perish/cure timers (broth, dressing, fish sauce, food oil, fruit syrup, cider/wine/spirits, soy milk, soy sauce) reviewed and made actually normal
+- Dumplings in soup reduced from 3 slots to 2
+- Roasted grains removed from meat & veggie stew
+- Unnecessary (ie. typo) pies removed; seeds can properly go into meatnut pies
+- Mystery pie texture added as a fallback (thanks to Fuego Fish!)
+- Mixed soulstorm brew pie added
+- All fruit alcohols can be used in stews
+- Meal lang strings updated to fix typos and add missing strings
+- Livermushroom text updated to tapir's liver
+- Meal lang strings for EF Meals Module finalized
+- Sausage shapes slightly re-oriented
 
 2.0.0-dev.18
 - Breadfruit fruit leather texture fixed
