@@ -1,0 +1,37 @@
+{
+	"editor": {
+		"backDropShape": "block/clay/bowl-empty-ground",
+		"collapsedPaths": "Root/bowl/poultry,Root/bowl/egg2,Root/bowl/egg,Root/bowl/fruit 2,Root/bowl/fruit 1,Root/bowl/meat stew,Root/bowl/red meat 2,Root/bowl/vegetable 2,Root/bowl/fish 2,Root/bowl/vegetable 1,Root/bowl/fish,Root/bowl/poultry 2,Root/bowl/red meat",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+	"textures": {
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [ 6.5, 0.0, 6.5 ],
+			"to": [ 6.5, 0.0, 6.5 ],
+			"faces": {
+			},
+			"children": [
+				{
+					"name": "topping",
+					"from": [ -0.099, 2.301, -0.099 ],
+					"to": [ 3.103, 2.401, 3.103 ],
+					"renderPass": 3,
+					"faces": {
+						"north": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
+						"east": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
+						"south": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
+						"west": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
+						"up": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 3.0 ] }
+					}
+				}
+			]
+		}
+	]}
