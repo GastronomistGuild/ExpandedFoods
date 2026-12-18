@@ -2,7 +2,24 @@
   {
     "op": "addmerge",
     "path": "/attributes/nutritionPropsWhenInMeal",
-    "value": { "health": 0.5, "foodcategory": "Grain" },
+    "value": { "health": 0.5, "foodcategory": "NoNutrition" },
+    "side": "server",
+    "file": "itemtypes/resource/crushed/salt.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "jam","meatystew","porridge","scrambledeggs","soup","vegetablestew" ],
+      "sound": "game:sounds/effect/seasoningspice.ogg",
+      "nutritionPropertiesByRecipeCode": {
+        "meatystew": { "health": 0.5, "foodcategory": "Protein" },
+        "porridge": { "health": 0.5, "foodcategory": "Grain" },
+        "scrambledeggs": { "health": 0.5, "foodcategory": "Protein" },
+        "soup": { "health": 0.5, "foodcategory": "vegetable" },
+        "vegetablestew": { "health": 0.5, "foodcategory": "vegetable" }
+      }
+    },
     "side": "server",
     "file": "itemtypes/resource/crushed/salt.json"
   }

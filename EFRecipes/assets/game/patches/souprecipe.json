@@ -306,19 +306,6 @@
     "op": "addmerge",
     "path": "/ingredients/6",
     "value": {
-      "code": "salt",
-      "validStacks": [ { "type": "item", "code": "salt" } ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "salt"
-    },
-    "side": "server",
-    "file": "recipes/cooking/soup.json"
-  },
-  {
-    "op": "addmerge",
-    "path": "/ingredients/7",
-    "value": {
       "code": "noodles",
       "validStacks": [
         { "type": "item", "code": "expandedfoods:pasta-cut", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
@@ -334,7 +321,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/7/validStacks/-",
+    "path": "/ingredients/6/validStacks/-",
     "value": [
         { "type": "item", "code": "expandedfoods:acornpasta-cut", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
         { "type": "item", "code": "expandedfoods:acornpasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
@@ -346,7 +333,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/8",
+    "path": "/ingredients/7",
     "value": {
       "code": "dumpling-extra1",
       "validStacks": [
@@ -361,7 +348,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/9",
+    "path": "/ingredients/8",
     "value": {
       "code": "dumpling-extra2",
       "validStacks": [

@@ -136,7 +136,7 @@ EF: Preserves Module begins...
 - Seaweed given new shape?
 - Dried numnums/cactus fruit no longer crashes handbook
 - Pasta can be dried on the meat rack
-- Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, and honey)
+- Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt)
 - Topping ingredient slot removed from scrambled eggs & soup recipe patches
 - Potent spirits have correct text in containers - DONE!!!
 

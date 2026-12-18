@@ -357,19 +357,6 @@
     "op": "addmerge",
     "path": "/ingredients/9",
     "value": {
-      "code": "salt",
-      "validStacks": [ { "type": "item", "code": "salt" } ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "salt"
-    },
-    "side": "server",
-    "file": "recipes/cooking/porridge.json"
-  },
-  {
-    "op": "addmerge",
-    "path": "/ingredients/10",
-    "value": {
       "code": "roastedgrain-extra",
       "validStacks": [
         { "type": "item", "code": "expandedfoods:roastedgrain-*" }

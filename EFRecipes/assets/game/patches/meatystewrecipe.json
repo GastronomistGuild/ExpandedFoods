@@ -476,23 +476,9 @@
     "file": "recipes/cooking/meatystew.json",
     "dependsOn": [{ "modid": "acorns" }]
   },
-  
   {
     "op": "addmerge",
     "path": "/ingredients/10",
-    "value": {
-      "code": "salt",
-      "validStacks": [ { "type": "item", "code": "salt" } ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "salt"
-    },
-    "side": "server",
-    "file": "recipes/cooking/meatystew.json"
-  },
-  {
-    "op": "addmerge",
-    "path": "/ingredients/11",
     "value": {
       "code": "broth",
       "validStacks": [
@@ -515,7 +501,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/12",
+    "path": "/ingredients/11",
     "value": {
       "code": "nuts-extra1",
       "validStacks": [
@@ -532,7 +518,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/13",
+    "path": "/ingredients/12",
     "value": {
       "code": "nuts-extra2",
       "validStacks": [
@@ -549,7 +535,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/14",
+    "path": "/ingredients/13",
     "value": {
       "code": "pasta",
       "validStacks": [

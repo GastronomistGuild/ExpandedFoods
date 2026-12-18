@@ -476,23 +476,8 @@
     "dependsOn": [{ "modid": "ancienttools" }]
   },
   {
-    "op": "addmerge",
-    "path": "/ingredients/9",
-    "value": {
-      "code": "salt",
-      "validStacks": [
-        { "type": "item", "code": "salt" }
-      ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "salt"
-    },
-    "side": "server",
-    "file": "recipes/cooking/scrambledeggs.json"
-  },
-  {
     "op": "add",
-    "path": "/ingredients/10",
+    "path": "/ingredients/9",
     "value": {
       "code": "milk-base",
       "validStacks": [
@@ -510,7 +495,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/11",
+    "path": "/ingredients/10",
     "value": {
       "code": "egg-extra3",
       "validStacks": [
@@ -528,7 +513,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/11/validStacks/-",
+    "path": "/ingredients/10/validStacks/-",
     "value": [
       { "type": "item", "code": "aculinaryartillery:eggyolkportion-capercaillie",  "shapeElement": "bowl/egg4/*", "textureMapping": ["scrambledegg", "eggyolkcapercaillie"] },
       { "type": "item", "code": "aculinaryartillery:eggyolkportion-goldenpheasant",  "shapeElement": "bowl/egg4/*", "textureMapping": ["scrambledegg", "eggyolkgoldenpheasant"] },
@@ -545,7 +530,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/12",
+    "path": "/ingredients/11",
     "value": {
       "code": "roastedgrain-extra",
       "validStacks": [
