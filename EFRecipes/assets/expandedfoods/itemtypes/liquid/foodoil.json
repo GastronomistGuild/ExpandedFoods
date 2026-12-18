@@ -22,7 +22,19 @@
 				"stack": { "type": "item", "code": "expandedfoods:foodoilportion-{type}" }
 			},
 			"nutritionPropsPerLitreWhenInMeal": { "satiety": 640, "health": 5, "foodcategory": "Vegetable" }
-		}
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "meatystew","porridge","scrambledeggs","vegetablestew" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+              "porridge": "expandedfoods:item/seasoning/topping-liquid",
+              "scrambledeggs": "expandedfoods:item/seasoning/topping-liquid",
+              "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+            }
+        }
 	},
 	"shape": { "base": "game:item/liquid" },
 	"texture": { "base": "game:item/liquid/foodoil" },

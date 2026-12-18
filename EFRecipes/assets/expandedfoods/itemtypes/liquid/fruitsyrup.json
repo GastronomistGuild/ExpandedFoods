@@ -52,7 +52,17 @@
 				"action": "DropContents",
 				"stack": { "type": "item", "code": "expandedfoods:fruitsyrupportion-{type}" }
 			}
-		}
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "porridge" ],
+            "sound": "game:sounds/effect/squish2.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "porridge": "expandedfoods:item/seasoning/topping-liquid"
+            },
+            "textureLoc": "game:item/gelatin/{type}"
+        }
 	},
     "shape": { "base": "aculinaryartillery:item/goop" },
 	"texturebytype": {

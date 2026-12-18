@@ -61,6 +61,18 @@
               "cheesemeatvegmushroom",
               "soycheesevegmushroom"
             ]
+        },
+        "seasoningProps": {
+            "recipeCodes": [ "meatystew","porridge","scrambledeggs","vegetablestew" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+              "porridge": "expandedfoods:item/seasoning/topping-liquid",
+              "scrambledeggs": "expandedfoods:item/seasoning/topping-liquid",
+              "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+            }
         }
     },
 	"shape": { "base": "game:item/liquid" },

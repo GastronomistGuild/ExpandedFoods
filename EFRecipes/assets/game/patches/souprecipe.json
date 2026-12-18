@@ -319,41 +319,6 @@
     "op": "addmerge",
     "path": "/ingredients/7",
     "value": {
-      "code": "eggyolk",
-      "validStacks": [
-        { "type": "item", "code": "aculinaryartillery:eggwhiteportion", "textureMapping": [ "topping", "eggwhite" ] },
-        { "type": "item", "code": "aculinaryartillery:eggyolkportion-chicken", "textureMapping": [ "topping", "eggyolkchicken" ] },
-        { "type": "item", "code": "aculinaryartillery:eggyolkfullportion-chicken", "textureMapping": [ "topping", "eggyolkfullchicken" ] }
-      ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "portionSizeLitres": 0.1,
-      "typeName": "liquidegg"
-    },
-    "side": "server",
-    "file": "recipes/cooking/soup.json"
-  },
- {
-    "op": "addeach",
-    "path": "/ingredients/7/validStacks/-",
-    "value": [
-      {"type": "item", "code": "aculinaryartillery:eggyolkportion-capercaillie", "shapeElement":"bowl/topping/*", "textureMapping": [ "topping", "eggyolkcapercaillie" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkfullportion-capercaillie", "shapeElement":"bowl/topping/*", "textureMapping": [ "topping", "eggyolkfullcapercaillie" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkportion-goldenpheasant", "shapeElement":"bowl/topping/*", "textureMapping": [ "topping", "eggyolkgoldenpheasant" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkfullportion-goldenpheasant", "shapeElement":"bowl/topping/*", "textureMapping": [ "topping", "eggyolkfullgoldenpheasant" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkportion-pheasant", "shapeElement":"bowl/topping/*",  "textureMapping": [ "topping", "eggyolkpheasant" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkfullportion-pheasant", "shapeElement":"bowl/topping/*",  "textureMapping": [ "topping", "eggyolkfullpheasant" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkportion-wildturkey", "shapeElement":"bowl/topping/*",  "textureMapping": [ "topping", "eggyolkwildturkey" ]},
-      {"type": "item", "code": "aculinaryartillery:eggyolkfullportion-wildturkey", "shapeElement":"bowl/topping/*",  "textureMapping": [ "topping", "eggyolkfullwildturkey" ]}
-    ],
-    "side": "server",
-    "file": "recipes/cooking/soup.json",	
-	"dependsOn": [{ "modid": "moreanimals" }]
-  },
-  {
-    "op": "addmerge",
-    "path": "/ingredients/8",
-    "value": {
       "code": "noodles",
       "validStacks": [
         { "type": "item", "code": "expandedfoods:pasta-cut", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
@@ -369,7 +334,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/8/validStacks/-",
+    "path": "/ingredients/7/validStacks/-",
     "value": [
         { "type": "item", "code": "expandedfoods:acornpasta-cut", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
         { "type": "item", "code": "expandedfoods:acornpasta-dried", "shapeElement": "bowl/noodles/*", "textureMapping": [ "noodles", "pasta" ] },
@@ -381,7 +346,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/9",
+    "path": "/ingredients/8",
     "value": {
       "code": "dumpling-extra1",
       "validStacks": [
@@ -396,7 +361,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/10",
+    "path": "/ingredients/9",
     "value": {
       "code": "dumpling-extra2",
       "validStacks": [

@@ -18,6 +18,18 @@
                 "stack": { "type": "item", "code": "expandedfoods:lard" } 
             },
             "nutritionPropsPerLitreWhenInMeal": { "satiety": 1000, "health": 5, "foodcategory": "Protein" }
+        },
+        "seasoningProps": {
+            "recipeCodes": [ "meatystew","porridge","scrambledeggs","vegetablestew" ],
+            "sound": "game:sounds/effect/squish2.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+                "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+                "porridge": "expandedfoods:item/seasoning/topping-liquid",
+                "scrambledeggs": "expandedfoods:item/seasoning/topping-liquid",
+                "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+            }
         }
     },
     "shape": { "base": "game:item/liquid" },

@@ -5,5 +5,20 @@
     "value": { "satiety": 225, "foodcategory": "Dairy" },
     "side": "server",
     "file": "itemtypes/liquid/dairy/milkportion.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "porridge" ],
+      "sound": "game:sounds/effect/squish2.ogg",
+      "isLiquid": true,
+      "portionSizeLitres": 0.1,
+      "shapeLocByRecipeCode": {
+        "porridge": "expandedfoods:item/seasoning/topping-liquid"
+      }
+    },
+    "side": "server",
+    "file": "itemtypes/liquid/dairy/milkportion.json"
   }
 ]

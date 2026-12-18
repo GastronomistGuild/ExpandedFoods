@@ -25,11 +25,11 @@
 					"to": [ 3.103, 2.401, 3.103 ],
 					"renderPass": 3,
 					"faces": {
-						"north": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
-						"east": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
-						"south": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
-						"west": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 0.5 ] },
-						"up": { "texture": "#topping", "uv": [ 0.0, 0.0, 3.0, 3.0 ] }
+						"north": { "texture": "#topping", "uv": [ 6.0, 10.0, 9.0, 10.5 ] },
+						"east": { "texture": "#topping", "uv": [ 6.0, 7.0, 9.0, 7.5 ] },
+						"south": { "texture": "#topping", "uv": [ 6.0, 11.0, 9.0, 11.5 ] },
+						"west": { "texture": "#topping", "uv": [ 6.0, 6.0, 9.0, 6.5 ] },
+						"up": { "texture": "#topping", "uv": [ 6.0, 6.0, 9.0, 9.0 ] }
 					}
 				}
 			]

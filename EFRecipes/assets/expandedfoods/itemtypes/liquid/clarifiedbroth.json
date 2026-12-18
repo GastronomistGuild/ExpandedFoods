@@ -31,7 +31,16 @@
               "*-vegetable": { "satiety": 170, "health": 2, "foodcategory": "Vegetable" },
               "*-meat": { "satiety": 200, "health": 2, "foodcategory": "Protein" }
             }
-		}
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "porridge" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "porridge": "expandedfoods:item/seasoning/topping-liquid"
+            }
+        }
 	},
 	"transitionableProps": [{
     		"type": "Perish",

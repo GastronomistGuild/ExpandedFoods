@@ -51,7 +51,17 @@
 				"foodcategory": "NoNutrition",
 				"intoxication": 2.0
 			}
-		}
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "meatystew","vegetablestew" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+              "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+            }
+        }
 	},
 	"transitionableProps": [{
     	"type": "Cure",

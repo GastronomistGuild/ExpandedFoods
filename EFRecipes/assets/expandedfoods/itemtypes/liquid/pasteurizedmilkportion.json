@@ -26,7 +26,16 @@
 				"health": 1,
 				"foodcategory": "Dairy"
 			}
-		}
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "porridge" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "porridge": "expandedfoods:item/seasoning/topping-liquid"
+            }
+        }
 	},
 	"shape": { "base": "game:item/liquid" },
 	"texture": { "base": "game:block/food/dairy/milk" },

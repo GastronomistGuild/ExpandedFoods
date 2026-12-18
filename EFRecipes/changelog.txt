@@ -136,7 +136,9 @@ EF: Preserves Module begins...
 - Seaweed given new shape?
 - Dried numnums/cactus fruit no longer crashes handbook
 - Pasta can be dried on the meat rack
-- Seasoning system added (for soy sauce)!
+- Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, and honey)
+- Topping ingredient slot removed from scrambled eggs & soup recipe patches
+- Potent spirits have correct text in containers - DONE!!!
 
 2.0.0-dev.19
 - Dependency updated to A Culinary Artillery 2.0.0-dev.33

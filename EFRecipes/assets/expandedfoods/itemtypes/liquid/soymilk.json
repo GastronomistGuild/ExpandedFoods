@@ -41,7 +41,18 @@
 					"stack": { "type": "item", "code": "expandedfoods:soymilk-raw" } 
 				}
 			}
-		}
+		},
+        "seasoningPropsByType": {
+            "*-edible": {
+                "recipeCodes": [ "porridge" ],
+                "sound": "game:sounds/effect/squish1.ogg",
+                "isLiquid": true,
+                "portionSizeLitres": 0.1,
+                "shapeLocByRecipeCode": {
+                  "porridge": "expandedfoods:item/seasoning/topping-liquid"
+                }
+            }
+        }
 	},
 	"variantgroups": [
 		{ "code": "state", "states": [ "raw", "edible"] }

@@ -63,13 +63,16 @@
             ]
         },
         "seasoningProps": {
-          "recipeCodes": [ "meatystew" ],
-          "sound": "game:sounds/effect/water-fill2.ogg",
-          "isLiquid": true,
-          "portionSizeLitres": 0.1,
-          "shapeLocByRecipeCode": {
-            "meatystew": "expandedfoods:item/seasoning/topping-liquid"
-          }
+            "recipeCodes": [ "meatystew","porridge","scrambledeggs","vegetablestew" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+                "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+                "porridge": "expandedfoods:item/seasoning/topping-liquid",
+                "scrambledeggs": "expandedfoods:item/seasoning/topping-liquid",
+                "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+            }
         }
 	},
 	"shape": { "base": "game:item/liquid" },

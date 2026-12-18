@@ -29,31 +29,31 @@
 		},
 		"bakingPropertiesByType": {
 			"*-cut": {
-        "temp": 160,
-        "levelFrom": 0,
-        "levelTo": 0.25,
-        "startScaleY": 1,
-        "endScaleY": 1,
-        "resultCode": "expandedfoods:pasta-dried"
-      },
+              "temp": 160,
+              "levelFrom": 0,
+              "levelTo": 0.25,
+              "startScaleY": 1,
+              "endScaleY": 1,
+              "resultCode": "expandedfoods:pasta-dried"
+            },
 			"*-dried": {
-        "temp": 160,
-        "levelFrom": 0.25,
-        "levelTo": 0.75,
-        "startScaleY": 1,
-        "endScaleY": 1,
-        "resultCode": "expandedfoods:pasta-charred",
-        "initialCode": "expandedfoods:pasta-cut"
-      },
-    "*-charred": {
-        "temp": 200,
-        "levelFrom": 0.75,
-        "levelTo": 1,
-        "startScaleY": 1,
-        "endScaleY": 1,
-        "resultcode": "game:charcoal",
-        "initialCode": "expandedfoods:pasta-dried"
-      }
+              "temp": 160,
+              "levelFrom": 0.25,
+              "levelTo": 0.75,
+              "startScaleY": 1,
+              "endScaleY": 1,
+              "resultCode": "expandedfoods:pasta-charred",
+              "initialCode": "expandedfoods:pasta-cut"
+            },
+            "*-charred": {
+              "temp": 200,
+              "levelFrom": 0.75,
+              "levelTo": 1,
+              "startScaleY": 1,
+              "endScaleY": 1,
+              "resultcode": "game:charcoal",
+              "initialCode": "expandedfoods:pasta-dried"
+            }
  		},
 		"onDisplayTransformByType": {
 			"@*-(cut|dried|charred)": {
@@ -61,7 +61,7 @@
 				"rotation": { "x": 0, "y": -39, "z": 0 },
 				"origin": { "x": 0, "y": 0, "z": 0 },
 				"scale": 0.5
-    	},
+    	    },
 			"*": { "translation": { "x": 0, "y": -0.25, "z": 0 }, "scale": 0.5 }
 		},
 		"expandedNutritionPropsByType": {
@@ -103,8 +103,15 @@
 			"*-charred": {
 				"game:flour-*": { "shape": "expandedfoods:shapes/item/food/bread/pasta/pastacut.json", "name": "flour", "textureMap": { "pastaraw": "{flour}charred" } }
 			}
-		}
-	},
+		},
+        "meathookableByType": {
+            "@*-(cut|dried|charred)": true,
+            "*": false
+        },
+        "meatHookShapeLoc": "expandedfoods:shapes/item/meathook/pasta.json",
+        "meatHookStackSize": 1,
+        "meatHookBulkMoveCount": 1
+      },
   	"textures": {
     	"flaxraw": {"base": "item/food/dumpling/flaxraw" },
     	"riceraw": {"base": "item/food/dumpling/riceraw" },
@@ -222,18 +229,18 @@
 	},
 	"transitionablePropsByType": {
 		"*-dried": [{
-        "type": "Perish",
-        "freshHours": { "avg": 2592 },
-        "transitionHours": { "avg": 1296 },
-        "transitionedStack": { "type": "item", "code": "game:rot" },
-        "transitionRatio": 1
+          "type": "Perish",
+          "freshHours": { "avg": 2592 },
+          "transitionHours": { "avg": 1296 },
+          "transitionedStack": { "type": "item", "code": "game:rot" },
+          "transitionRatio": 1
 		}],
-    "*-charred": [{
-        "type": "Perish",
-        "freshHours": { "avg": 3888 },
-        "transitionHours": { "avg": 1296 },
-        "transitionedStack": { "type": "item", "code": "game:rot" },
-        "transitionRatio": 1
+        "*-charred": [{
+          "type": "Perish",
+          "freshHours": { "avg": 3888 },
+          "transitionHours": { "avg": 1296 },
+          "transitionedStack": { "type": "item", "code": "game:rot" },
+          "transitionRatio": 1
 		}],
 		"*": [{
 			"type": "Perish",

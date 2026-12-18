@@ -1,0 +1,56 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "meatystew","porridge","soup","vegetablestew" ],
+      "sound": "game:sounds/effect/squish1.ogg",
+      "isLiquid": true,
+      "portionSizeLitres": 0.1,
+      "shapeLocByRecipeCode": {
+        "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+        "porridge": "expandedfoods:item/seasoning/topping-liquid",
+        "soup": "expandedfoods:item/seasoning/topping-liquid",
+        "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+      }
+    },
+    "side": "server",
+    "file": "aculinaryartillery:itemtypes/liquid/eggwhite.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "meatystew","porridge","soup","vegetablestew" ],
+      "sound": "game:sounds/effect/squish1.ogg",
+      "isLiquid": true,
+      "portionSizeLitres": 0.1,
+      "shapeLocByRecipeCode": {
+        "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+        "porridge": "expandedfoods:item/seasoning/topping-liquid",
+        "soup": "expandedfoods:item/seasoning/topping-liquid",
+        "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+      }
+    },
+    "side": "server",
+    "file": "aculinaryartillery:itemtypes/liquid/eggyolk.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "meatystew","porridge","soup","vegetablestew" ],
+      "sound": "game:sounds/effect/squish1.ogg",
+      "isLiquid": true,
+      "portionSizeLitres": 0.1,
+      "shapeLocByRecipeCode": {
+        "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+        "porridge": "expandedfoods:item/seasoning/topping-liquid",
+        "soup": "expandedfoods:item/seasoning/topping-liquid",
+        "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+      }
+    },
+    "side": "server",
+    "file": "aculinaryartillery:itemtypes/liquid/eggyolkfull.json"
+  }
+]

@@ -78,7 +78,17 @@
 			"distilledStack": { "type": "item", "code": "game:spiritportion-{fruit}" },
 			"ratio": 0.4
 			}
-		}		
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "meatystew","vegetablestew" ],
+            "sound": "game:sounds/effect/squish1.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+              "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+            }
+        }
 	},
 	"transitionableProps": [{
     		"type": "Perish",

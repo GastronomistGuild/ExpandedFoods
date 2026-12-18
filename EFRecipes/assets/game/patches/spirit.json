@@ -31,5 +31,21 @@
     "value": [{ "title": "expandedfoods:item-handbooktitle-alcoholagingguide", "text": "expandedfoods:item-handbooktext-alcoholagingguide" }],
     "side": "server",
     "file": "itemtypes/liquid/spirit.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "meatystew","vegetablestew" ],
+      "sound": "game:sounds/effect/squish1.ogg",
+      "isLiquid": true,
+      "portionSizeLitres": 0.1,
+      "shapeLocByRecipeCode": {
+        "meatystew": "expandedfoods:item/seasoning/topping-liquid",
+        "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
+      }
+    },
+    "side": "server",
+    "file": "itemtypes/liquid/spirit.json"
   }
 ]

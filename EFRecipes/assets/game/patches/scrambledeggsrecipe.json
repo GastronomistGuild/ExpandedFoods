@@ -479,25 +479,6 @@
     "op": "addmerge",
     "path": "/ingredients/9",
     "value": {
-      "code": "topping-sauce",
-      "validStacks": [
-        { "type": "item", "code": "expandedfoods:fishsauce", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "fishsauce" ] },
-        { "type": "item", "code": "expandedfoods:soysauce", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "fishsauce" ] },
-        { "type": "item", "code": "expandedfoods:foodoilportion-*", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "foodoil" ] },
-        { "type": "item", "code": "expandedfoods:lard", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "lard" ] }
-      ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "portionSizeLitres":  0.1,
-      "typeName": "topping"
-    },
-    "side": "server",
-    "file": "recipes/cooking/scrambledeggs.json"
-  },
-  {
-    "op": "addmerge",
-    "path": "/ingredients/10",
-    "value": {
       "code": "salt",
       "validStacks": [
         { "type": "item", "code": "salt" }
@@ -511,7 +492,7 @@
   },
   {
     "op": "add",
-    "path": "/ingredients/11",
+    "path": "/ingredients/10",
     "value": {
       "code": "milk-base",
       "validStacks": [
@@ -529,7 +510,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/12",
+    "path": "/ingredients/11",
     "value": {
       "code": "egg-extra3",
       "validStacks": [
@@ -547,7 +528,7 @@
   },
   {
     "op": "addeach",
-    "path": "/ingredients/12/validStacks/-",
+    "path": "/ingredients/11/validStacks/-",
     "value": [
       { "type": "item", "code": "aculinaryartillery:eggyolkportion-capercaillie",  "shapeElement": "bowl/egg4/*", "textureMapping": ["scrambledegg", "eggyolkcapercaillie"] },
       { "type": "item", "code": "aculinaryartillery:eggyolkportion-goldenpheasant",  "shapeElement": "bowl/egg4/*", "textureMapping": ["scrambledegg", "eggyolkgoldenpheasant"] },
@@ -564,7 +545,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/13",
+    "path": "/ingredients/12",
     "value": {
       "code": "roastedgrain-extra",
       "validStacks": [
