@@ -138,8 +138,8 @@ EF: Preserves Module begins...
 
 
 2.0.0-dev.20
-- Dried numnums/cactus fruit removed from EF until 1.23 arrives
 - Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt, breadcrumbs, peanuts, dried/normal fruit)
+- Dried numnums/cactus fruit removed from EF until 1.23 arrives
 - Topping & salt ingredient slots removed from scrambled eggs & soup recipe patches
 - Potent spirits have correct text in containers
 - Various liquid nutrition patches updated to actually work
