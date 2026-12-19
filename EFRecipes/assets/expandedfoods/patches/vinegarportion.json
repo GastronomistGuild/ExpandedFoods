@@ -23,7 +23,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/attributes/nutritionPropsPerLitreWhenInMeal",
+    "path": "/attributes/waterTightContainerProps/nutritionPropsPerLitreWhenInMeal",
     "value": {
       "satiety": 50,
       "health": 2.5,

@@ -139,6 +139,7 @@ EF: Preserves Module begins...
 - Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt)
 - Topping ingredient slot removed from scrambled eggs & soup recipe patches
 - Potent spirits have correct text in containers - DONE!!!
+- Various liquid nutrition patches updated to actually work - DONE!!!
 
 2.0.0-dev.19
 - Dependency updated to A Culinary Artillery 2.0.0-dev.33

@@ -1,7 +1,7 @@
 [
   {
     "op": "addmerge",
-    "path": "/attributes/nutritionPropsPerLitreWhenInMeal",
+    "path": "/attributes/waterTightContainerProps/nutritionPropsPerLitreWhenInMeal",
     "value": { "satiety": 225, "foodcategory": "Dairy" },
     "side": "server",
     "file": "itemtypes/liquid/dairy/milkportion.json"
