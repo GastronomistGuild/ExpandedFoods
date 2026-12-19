@@ -7,6 +7,7 @@
 	"variantgroups": [
 		{ "code": "fruit",  "loadFromProperties": "block/fruit" }
 	],
+    "skipVariants": ["*-plumnatal","*-cactusfruit"],
 	"materialDensityByType": {"*-cranberry": 600},
 	"attributes": {
 		"displaycaseable": true,

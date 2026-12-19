@@ -134,7 +134,7 @@ MISC:
 2.0.0-dev.20
 EF: Preserves Module begins...
 - Seaweed given new shape?
-- Dried numnums/cactus fruit no longer crashes handbook
+- Dried numnums/cactus fruit removed from EF until 1.23 arrives - DONE!!!
 - Pasta can be dried on the meat rack
 - Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt, breadcrumbs, peanuts, dried/normal fruit) - DONE!!!
 - Topping & salt ingredient slots removed from scrambled eggs & soup recipe patches - DONE!!!
