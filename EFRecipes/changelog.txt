@@ -137,7 +137,7 @@ EF: Preserves Module begins...
 - Dried numnums/cactus fruit no longer crashes handbook
 - Pasta can be dried on the meat rack
 - Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt, breadcrumbs, peanuts, dried/normal fruit) - DONE!!!
-- Topping ingredient slot removed from scrambled eggs & soup recipe patches
+- Topping & salt ingredient slots removed from scrambled eggs & soup recipe patches - DONE!!!
 - Potent spirits have correct text in containers - DONE!!!
 - Various liquid nutrition patches updated to actually work - DONE!!!
 - Acorns portion can be used in pies/as seasoning - DONE!!!
