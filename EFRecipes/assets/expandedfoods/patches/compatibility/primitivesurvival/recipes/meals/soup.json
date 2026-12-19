@@ -9,7 +9,7 @@
                 "code": "expandedfoods:crabnugget-raw",
                 "shapeElement": "bowl/meatnugget 1/*",
 	            "textureMapping": [
-      		        "meat",
+      		        "meatnugget",
         	        "crabmeat"
       	        ]
             },
@@ -18,93 +18,84 @@
                 "code": "expandedfoods:snakenugget-raw",
                 "shapeElement": "bowl/meatnugget 1/*",
 	            "textureMapping": [
-      		        "meat",
+      		        "meatnugget",
         	        "snakemeat"
       	        ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagecrab-*-raw",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "crabmeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagecrab-*-dried",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "crabmeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagecrab-*-curing",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "crabmeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagecrab-*-cured",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "crabmeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagesnake-*-raw",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "snakemeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagesnake-*-dried",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "snakemeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagesnake-*-curing",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "snakemeat"
+                ]
+            },
+            {
+                "type": "item",
+                "code": "expandedfoods:sausagesnake-*-cured",
+                "shapeElement": "bowl/meatnugget 1/*",
+                "textureMapping": [
+                    "meatnugget",
+                    "snakemeat"
+                ]
             }
         ],
         "side": "server",
         "dependsOn": [{ "modid": "primitivesurvival" }]
-    },
-    {
-        "op": "addeach",
-        "path": "/ingredients/4/validStacks/-",
-        "value": [
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagecrab-*-raw",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "crabmeat"
-            ]
-        },    
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagecrab-*-dried",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "crabmeat"
-            ]
-        },    
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagecrab-*-curing",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "crabmeat"
-            ]
-        },    
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagecrab-*-cured",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "crabmeat"
-            ]
-        },    
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagesnake-*-raw",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "snakemeat"
-            ]
-        },    
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagesnake-*-dried",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "snakemeat"
-            ]
-        },
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagesnake-*-curing",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "snakemeat"
-            ]
-        },    
-        {
-            "type": "item",
-            "code": "expandedfoods:sausagesnake-*-cured",
-            "shapeElement": "bowl/meatnugget 1/*",
-            "textureMapping": [
-                "meatnugget",
-                "snakemeat"
-            ]
-        }
-    ],
-    "file": "game:recipes/cooking/soup.json",
-    "side": "server",
-    "dependsOn": [ { "modid": "primitivesurvival" } ]
-  }
+    }
 ]

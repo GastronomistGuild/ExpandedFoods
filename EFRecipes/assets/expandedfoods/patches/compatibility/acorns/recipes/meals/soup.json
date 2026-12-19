@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addmerge",
-    "path": "/ingredients/9/validStacks/-",
+    "path": "/ingredients/7/validStacks/-",
     "value": {
       "type": "item",
       "code": "expandedfoods:acorndumpling-raw",
@@ -14,7 +14,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/10/validStacks/-",
+    "path": "/ingredients/8/validStacks/-",
     "value": {
       "type": "item",
       "code": "expandedfoods:acorndumpling-raw",

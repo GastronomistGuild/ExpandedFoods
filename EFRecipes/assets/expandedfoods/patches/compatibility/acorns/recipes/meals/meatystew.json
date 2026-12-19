@@ -1,7 +1,7 @@
 ﻿[
   {
     "op": "addmerge",
-    "path": "/ingredients/2/validStacks/-",
+    "path": "/ingredients/3/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acorndumpling-raw", "shapeElement": "bowl/dumplings1/*", "textureMapping": [ "dumpling", "dumpling" ] },
     "file": "game:recipes/cooking/meatystew.json",
     "side": "server",
@@ -17,7 +17,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/12/validStacks/-",
+    "path": "/ingredients/11/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornportion", "shapeElement": "bowl/nuts 1/*", "textureMapping": [ "acorns", "acorns" ] },
     "file": "recipes/cooking/meatystew.json",
     "side": "server",
@@ -25,7 +25,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/13/validStacks/1",
+    "path": "/ingredients/12/validStacks/-",
     "value":  { "type": "item", "code": "expandedfoods:acornportion", "shapeElement": "bowl/nuts 2/*", "textureMapping": [ "acorns", "acorns" ] },
     "file": "recipes/cooking/meatystew.json",
     "side": "server",
@@ -33,7 +33,7 @@
   },
   {
     "op": "addmerge",
-    "path": "/ingredients/15/validStacks/1",
+    "path": "/ingredients/13/validStacks/-",
     "value": { "type": "item", "code": "expandedfoods:acornpasta-cooked",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "pasta"] },   
     "file": "recipes/cooking/meatystew.json",
     "side": "server",

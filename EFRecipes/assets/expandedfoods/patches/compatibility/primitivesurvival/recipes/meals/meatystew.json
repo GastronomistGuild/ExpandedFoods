@@ -13,7 +13,7 @@
     {
         "file": "game:recipes/cooking/meatystew.json",
         "op": "addeach",
-        "path": "/ingredients/2/validStacks/-",
+        "path": "/ingredients/3/validStacks/-",
         "value": [
             { "type": "item", "code": "expandedfoods:crabnugget-raw", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": [ "meat", "crabmeat" ] },
             { "type": "item", "code": "expandedfoods:snakenugget-raw", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": [ "meat", "snakemeat" ] }
@@ -23,7 +23,7 @@
     },
     {
         "op": "addeach",
-        "path": "/ingredients/2/validStacks/-",
+        "path": "/ingredients/3/validStacks/-",
         "value": [
         { "type": "item", "code": "expandedfoods:sausagecrab-*-raw", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": [ "meatnugget", "crabmeat" ] },    
         { "type": "item", "code": "expandedfoods:sausagecrab-*-dried", "shapeElement": "bowl/meatnugget 1/*", "textureMapping": [ "meatnugget", "crabmeat" ] },    
@@ -41,7 +41,7 @@
   {
     "file": "game:recipes/cooking/meatystew.json",
     "op": "addeach",
-    "path": "/ingredients/3/validStacks/-",
+    "path": "/ingredients/4/validStacks/-",
     "value": [
         { "type": "item", "code": "expandedfoods:crabnugget-raw", "shapeElement": "bowl/meatnugget 2/*", "textureMapping": [ "meat", "crabmeat" ] },
         { "type": "item", "code": "expandedfoods:snakenugget-raw", "shapeElement": "bowl/meatnugget 2/*", "textureMapping": [ "meat", "snakemeat" ] },
