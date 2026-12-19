@@ -47,5 +47,16 @@
     },
     "side": "server",
     "file": "itemtypes/food/legume.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningProps",
+    "value": {
+      "recipeCodes": [ "meatystew","porridge","scrambledeggs","soup","vegetablestew" ],
+      "sound": "game:sounds/block/leafy-picking.ogg",
+      "shapeLoc": "expandedfoods:item/seasoning/peanuts"
+    },
+    "side": "server",
+    "file": "itemtypes/food/legume.json"
   }
 ]

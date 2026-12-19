@@ -67,7 +67,14 @@
 			"translation": { "x": 0, "y": -0.25, "z": 0 },
 			"rotation": { "x": 0, "y": 45, "z": 0 },
 			"scale": 0.5 
-		}
+		},
+        "seasoningPropsByType": {
+            "@*-(cooked|kernels)": {
+              "recipeCodes": [ "meatystew","porridge","scrambledeggs","soup","vegetablestew" ],
+              "sound": "game:sounds/block/leafy-picking.ogg",
+              "shapeLoc": "expandedfoods:item/seasoning/peanuts"
+            }
+        }
 	},
 	"texturesByType": {
 		"*": { "peanut": { "base": "item/food/peanut/cooked" } }

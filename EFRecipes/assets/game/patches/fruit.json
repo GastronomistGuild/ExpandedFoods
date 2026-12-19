@@ -127,5 +127,41 @@
     "path": "/attributes/inPiePropertiesByType/*",
     "file": "itemtypes/food/fruit.json",
     "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/seasoningPropsByType",
+    "value": {
+      "@*-(pinkapple|redapple|yellowapple|blackcurrant|redcurrant|whitecurrant|peach|pear|orange|breadfruit|lychee|pomegranate)": {
+        "recipeCodes": [ "jam","meatystew","porridge","vegetablestew" ],
+        "sound": "game:sounds/block/leafy-picking.ogg",
+        "shapeLoc": "expandedfoods:item/seasoning/specialfruit"
+      },
+      "*": {
+        "recipeCodes": [ "jam","meatystew","porridge","vegetablestew" ],
+        "sound": "game:sounds/block/leafy-picking.ogg",
+        "shapeLoc": "expandedfoods:item/seasoning/peanuts"
+      }
+    },
+    "side": "server",
+    "file": "itemtypes/food/fruit.json"
+  },
+  {
+    "op": "addmerge",
+    "path": "/texturesByType",
+    "value": {
+      "@*-(pinkapple|redapple|yellowapple)": {
+        //For seasoning shape
+        "fruit": {"base":"block/food/pie/fill-apple"},
+        "peanut": {"base":"item/food/fruit/apple"}
+      },
+      "*": {
+        //For seasoning shape
+        "fruit": {"base":"block/food/pie/fill-{fruit}"},
+        "peanut": {"base":"item/food/fruit/{fruit}"}
+      }
+    },
+    "side": "server",
+    "file": "itemtypes/food/fruit.json"
   }
 ]

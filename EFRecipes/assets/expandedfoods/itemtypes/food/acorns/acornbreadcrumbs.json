@@ -21,7 +21,11 @@
 				"*":  220 
 			},
 			"foodcategory": "Grain" 
-		}
+		},
+        "seasoningProps": {
+            "recipeCodes": [ "meatystew","porridge","scrambledeggs","soup","veggiestew" ],
+            "sound": "expandedfoods:sounds/effect/spice.ogg"
+        }
 	},
 	"variantgroups": [
 		{ "code": "type", "states": ["acornspelt", "acornrye", "acornflax", "acornrice", "acorncassava", "acornamaranth", "acornsunflower",

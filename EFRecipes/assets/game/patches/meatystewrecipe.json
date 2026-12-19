@@ -482,14 +482,14 @@
     "value": {
       "code": "broth",
       "validStacks": [
-        { "type": "item", "code": "expandedfoods:brothportion-bone", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "bonebroth" ] },
-        { "type": "item", "code": "expandedfoods:brothportion-meat", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "meatbroth" ] },
-        { "type": "item", "code": "expandedfoods:brothportion-vegetable", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "vegetablebroth" ] },
-        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-bone", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "bonebroth" ] },
-        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-meat", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "meatbroth" ] },
-        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-vegetable", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "vegetablebroth" ] },
-        { "type": "item", "code": "expandedfoods:brothportion-fish", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "fishbroth" ] },
-        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-fish", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "fishbroth" ] }
+        { "type": "item", "code": "expandedfoods:brothportion-bone" },
+        { "type": "item", "code": "expandedfoods:brothportion-meat" },
+        { "type": "item", "code": "expandedfoods:brothportion-vegetable"  },
+        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-bone" },
+        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-meat" },
+        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-vegetable" },
+        { "type": "item", "code": "expandedfoods:brothportion-fish" },
+        { "type": "item", "code": "expandedfoods:clarifiedbrothportion-fish" }
       ],
       "minQuantity": 0,
       "maxQuantity": 1,

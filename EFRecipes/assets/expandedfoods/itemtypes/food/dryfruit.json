@@ -558,11 +558,39 @@
 		"inContainerTextureByType": {
 			"@*-(redapple|pinkapple|yellowapple)": { "base": "game:block/barrel/apple" },
 			"*": { "base": "game:block/barrel/{fruit}" }
-		}
+		},
+        "seasoningPropsByType": {
+          "@*-(pinkapple|redapple|yellowapple)": {
+            "recipeCodes": [ "jam","meatystew","porridge","vegetablestew" ],
+            "sound": "game:sounds/block/leafy-picking.ogg",
+            "shapeLoc": "expandedfoods:item/seasoning/specialfruit"
+          },
+          "*": {
+            "recipeCodes": [ "jam","meatystew","porridge","vegetablestew" ],
+            "sound": "game:sounds/block/leafy-picking.ogg",
+            "shapeLoc": "expandedfoods:item/seasoning/peanuts"
+          }
+        }
 	},
 	"shapebytype": { 
 		"*": { "base": "item/food/dryfruit/{fruit}" }
 	},
+    "texturesByType": {
+      "@*-(pinkapple|redapple|yellowapple)": {
+        "fill-apple": {"base":"item/food/dryfruit/fill-apple"},
+        "{fruit}": {"base":"item/food/dryfruit/{fruit}"},
+        //For seasoning shape
+        "fruit": {"base":"game:block/food/pie/fill-apple"},
+        "peanut": {"base":"item/food/dryfruit/{fruit}"}
+      },
+      "*": {
+        "fill-{fruit}": {"base":"item/food/dryfruit/fill-{fruit}"},
+        "{fruit}": {"base":"item/food/dryfruit/{fruit}"},
+        //For seasoning shape
+        "fruit": {"base":"game:block/food/pie/fill-{fruit}"},
+        "peanut": {"base":"item/food/dryfruit/{fruit}"}
+      }
+    },
 	"creativeinventory": { "general": ["*"], "items": ["*"], "expandedfoods": ["*"] },
 	"nutritionPropsByType": {
 		"*-saguaro": { "satiety": 50, "health": 0.5, "foodcategory": "Fruit" },

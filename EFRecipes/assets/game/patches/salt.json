@@ -11,13 +11,13 @@
     "path": "/attributes/seasoningProps",
     "value": {
       "recipeCodes": [ "jam","meatystew","porridge","scrambledeggs","soup","vegetablestew" ],
-      "sound": "game:sounds/effect/seasoningspice.ogg",
+      "sound": "expandedfoods:sounds/effect/spice.ogg",
       "nutritionPropertiesByRecipeCode": {
         "meatystew": { "health": 0.5, "foodcategory": "Protein" },
         "porridge": { "health": 0.5, "foodcategory": "Grain" },
         "scrambledeggs": { "health": 0.5, "foodcategory": "Protein" },
-        "soup": { "health": 0.5, "foodcategory": "vegetable" },
-        "vegetablestew": { "health": 0.5, "foodcategory": "vegetable" }
+        "soup": { "health": 0.5, "foodcategory": "Vegetable" },
+        "vegetablestew": { "health": 0.5, "foodcategory": "Vegetable" }
       }
     },
     "side": "server",

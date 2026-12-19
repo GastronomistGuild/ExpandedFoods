@@ -1,0 +1,261 @@
+{
+	"editor": {
+		"backDropShape": "block/clay/bowl-empty-ground",
+		"collapsedPaths": "Root/bowl/poultry,Root/bowl/egg2,Root/bowl/egg,Root/bowl/fruit 2,Root/bowl/fruit 1,Root/bowl/meat stew,Root/bowl/red meat 2,Root/bowl/vegetable 2,Root/bowl/fish 2,Root/bowl/vegetable 1,Root/bowl/fish,Root/bowl/poultry 2,Root/bowl/red meat",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"peanut": [16,16]
+	},
+	"textures": {
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [ 8.0, 2.0, 8.0 ],
+			"to": [ 8.0, 2.0, 8.0 ],
+			"rotationOrigin": [ 8.0, 2.0, 8.0 ],
+			"faces": {
+			},
+			"children": [
+				{
+					"name": "kernel2",
+					"from": [ 1.13, 0.1, 0.97 ],
+					"to": [ 1.63, 0.6, 1.47 ],
+					"rotationOrigin": [ 1.4667, 0.1, 1.1333 ],
+					"rotationX": 22.5,
+					"rotationY": 36.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 8.0, 2.0, 9.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 12.0, 5.0, 13.0, 6.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 15.0, 6.0, 16.0, 7.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 12.0, 5.0, 13.0, 6.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 10.0, 0.0, 11.0, 1.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 13.0, 7.0, 14.0, 8.0 ] }
+					}
+				},
+				{
+					"name": "kernel3",
+					"from": [ 0.33, 0.2, 1.67 ],
+					"to": [ 0.83, 0.7, 2.17 ],
+					"rotationOrigin": [ 0.6667, 0.2, 1.8333 ],
+					"rotationX": -45.0,
+					"rotationY": -36.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 9.0, 2.0, 10.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 11.0, 5.0, 12.0, 6.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 12.0, 3.0, 13.0, 4.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 14.0, 5.0, 15.0, 6.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 9.0, 2.0, 10.0, 3.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 8.0, 7.0, 9.0, 8.0 ] }
+					}
+				},
+				{
+					"name": "kernel4",
+					"from": [ 0.87, 0.3, 0.47 ],
+					"to": [ 1.37, 0.8, 0.97 ],
+					"rotationOrigin": [ 1.2, 0.3, 0.6333 ],
+					"rotationX": -45.0,
+					"rotationY": 67.5,
+					"rotationZ": -22.5,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 10.0, 2.0, 11.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 9.0, 5.0, 10.0, 6.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 15.0, 2.0, 16.0, 3.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 14.0, 7.0, 15.0, 8.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 9.0, 1.0, 10.0, 2.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 9.0, 5.0, 10.0, 6.0 ] }
+					}
+				},
+				{
+					"name": "kernel1",
+					"from": [ 1.32, 0.3, -1.9 ],
+					"to": [ 1.82, 0.8, -1.4 ],
+					"rotationOrigin": [ 1.3152, 0.3, -1.8985 ],
+					"rotationX": 22.5,
+					"rotationY": 11.0,
+					"rotationZ": 45.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 14.0, 1.0, 15.0, 2.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 14.0, 6.0, 15.0, 7.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 13.0, 3.0, 14.0, 4.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 13.0, 2.0, 14.0, 3.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 9.0, 3.0, 10.0, 4.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 10.0, 5.0, 11.0, 6.0 ] }
+					}
+				},
+				{
+					"name": "kernel5",
+					"from": [ 0.22, 0.67, -0.67 ],
+					"to": [ 0.72, 1.17, -0.17 ],
+					"rotationOrigin": [ 0.2224, 0.6667, -0.6694 ],
+					"rotationX": -11.0,
+					"rotationY": -43.0,
+					"rotationZ": -51.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 10.0, 4.0, 11.0, 5.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 15.0, 6.0, 16.0, 7.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 11.0, 3.0, 12.0, 4.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 10.0, 4.0, 11.0, 5.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 8.0, 4.0, 9.0, 5.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 10.0, 8.0, 11.0, 9.0 ] }
+					}
+				},
+				{
+					"name": "kernel6",
+					"from": [ 1.53, 0.57, -0.87 ],
+					"to": [ 2.03, 1.07, -0.37 ],
+					"rotationOrigin": [ 1.5333, 0.5667, -0.8667 ],
+					"rotationX": 51.0,
+					"rotationY": -131.0,
+					"rotationZ": -17.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 9.0, 1.0, 10.0, 2.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 13.0, 4.0, 14.0, 5.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 13.0, 5.0, 14.0, 6.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 11.0, 2.0, 12.0, 3.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 14.0, 4.0, 15.0, 5.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 11.0, 6.0, 12.0, 7.0 ] }
+					}
+				},
+				{
+					"name": "kernel7",
+					"from": [ -0.88, 0.5, -2.03 ],
+					"to": [ -0.38, 1.0, -1.53 ],
+					"rotationOrigin": [ -0.8848, 0.5, -2.0318 ],
+					"rotationX": 41.0,
+					"rotationY": -29.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 12.0, 2.0, 13.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 11.0, 1.0, 12.0, 2.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 10.0, 7.0, 11.0, 8.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 13.0, 1.0, 14.0, 2.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 11.0, 3.0, 12.0, 4.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 12.0, 6.0, 13.0, 7.0 ] }
+					}
+				},
+				{
+					"name": "kernel8",
+					"from": [ 0.02, 0.5, 0.63 ],
+					"to": [ 0.52, 1.0, 1.13 ],
+					"rotationOrigin": [ 0.0152, 0.5, 0.6349 ],
+					"rotationX": 45.0,
+					"rotationY": 47.0,
+					"rotationZ": -22.5,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 8.0, 0.0, 9.0, 1.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 10.0, 6.0, 11.0, 7.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 10.0, 3.0, 11.0, 4.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 14.0, 1.0, 15.0, 2.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 12.0, 7.0, 13.0, 8.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 14.0, 5.0, 15.0, 6.0 ] }
+					}
+				},
+				{
+					"name": "kernel9",
+					"from": [ -1.35, 0.1, -0.9 ],
+					"to": [ -0.85, 0.6, -0.4 ],
+					"rotationOrigin": [ -1.3515, 0.1, -0.8985 ],
+					"rotationX": -59.0,
+					"rotationY": -108.0,
+					"rotationZ": 11.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 10.0, 5.0, 11.0, 6.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 12.0, 3.0, 13.0, 4.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 9.0, 3.0, 10.0, 4.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 12.0, 1.0, 13.0, 2.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 14.0, 6.0, 15.0, 7.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 15.0, 5.0, 16.0, 6.0 ] }
+					}
+				},
+				{
+					"name": "kernel10",
+					"from": [ -0.72, 0.5, -0.63 ],
+					"to": [ -0.22, 1.0, -0.13 ],
+					"rotationOrigin": [ -0.7182, 0.5, -0.6318 ],
+					"rotationX": 45.0,
+					"rotationY": -125.0,
+					"rotationZ": 22.5,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 9.0, 2.0, 10.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 12.0, 2.0, 13.0, 3.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 11.0, 1.0, 12.0, 2.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 12.0, 7.0, 13.0, 8.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 10.0, 5.0, 11.0, 6.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 14.0, 2.0, 15.0, 3.0 ] }
+					}
+				},
+				{
+					"name": "kernel11",
+					"from": [ -1.5, 0.4, 1.0 ],
+					"to": [ -1.0, 0.9, 1.5 ],
+					"rotationOrigin": [ -1.1667, 0.4, 1.1667 ],
+					"rotationX": 11.0,
+					"rotationY": -50.0,
+					"rotationZ": 72.5,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 8.0, 3.0, 9.0, 4.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 9.0, 6.0, 10.0, 7.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 13.0, 6.0, 14.0, 7.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 11.0, 4.0, 12.0, 5.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 14.0, 4.0, 15.0, 5.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 13.0, 2.0, 14.0, 3.0 ] }
+					}
+				},
+				{
+					"name": "kernel12",
+					"from": [ -1.27, 0.3, 1.23 ],
+					"to": [ -0.77, 0.8, 1.73 ],
+					"rotationOrigin": [ -0.9333, 0.3, 1.4 ],
+					"rotationX": 11.0,
+					"rotationY": 122.0,
+					"rotationZ": 55.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 9.0, 2.0, 10.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 12.0, 5.0, 13.0, 6.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 9.0, 1.0, 10.0, 2.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 15.0, 6.0, 16.0, 7.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 9.0, 2.0, 10.0, 3.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 13.0, 6.0, 14.0, 7.0 ] }
+					}
+				},
+				{
+					"name": "kernel13",
+					"from": [ -0.17, 0.6, -1.57 ],
+					"to": [ 0.33, 1.1, -1.07 ],
+					"rotationOrigin": [ 0.1667, 0.6, -1.4 ],
+					"rotationX": 58.0,
+					"rotationY": 9.0,
+					"rotationZ": 14.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 11.0, 2.0, 12.0, 3.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 13.0, 5.0, 14.0, 6.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 9.0, 1.0, 10.0, 2.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 12.0, 3.0, 13.0, 4.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 9.0, 5.0, 10.0, 6.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 14.0, 7.0, 15.0, 8.0 ] }
+					}
+				},
+				{
+					"name": "kernel14",
+					"from": [ -0.9333, 0.7, -0.0333 ],
+					"to": [ -0.4333, 1.2, 0.4667 ],
+					"rotationOrigin": [ -0.6, 0.7, 0.1333 ],
+					"rotationX": 65.0,
+					"rotationY": -20.0,
+					"rotationZ": -17.0,
+					"faces": {
+						"north": { "texture": "#peanut", "uv": [ 9.0, 0.0, 10.0, 1.0 ] },
+						"east": { "texture": "#peanut", "uv": [ 8.0, 2.0, 9.0, 3.0 ] },
+						"south": { "texture": "#peanut", "uv": [ 12.0, 6.0, 13.0, 7.0 ] },
+						"west": { "texture": "#peanut", "uv": [ 13.0, 3.0, 14.0, 4.0 ] },
+						"up": { "texture": "#peanut", "uv": [ 13.0, 7.0, 14.0, 8.0 ] },
+						"down": { "texture": "#peanut", "uv": [ 11.0, 6.0, 12.0, 7.0 ] }
+					}
+				}
+			]
+		}
+	]}
