@@ -53,7 +53,8 @@
         "shapeLocByRecipeCode": {
           "meatystew": "expandedfoods:item/seasoning/topping-liquid",
           "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
-        }
+        },
+        "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
     },
     "side": "server",
     "file": "itemtypes/liquid/cider.json"

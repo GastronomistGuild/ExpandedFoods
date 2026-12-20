@@ -34,7 +34,8 @@
             "portionSizeLitres": 0.1,
             "shapeLocByRecipeCode": {
               "porridge": "expandedfoods:item/seasoning/topping-liquid"
-            }
+            },
+            "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
         }
 	},
 	"shape": { "base": "game:item/liquid" },

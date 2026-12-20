@@ -12,7 +12,8 @@
         "porridge": "expandedfoods:item/seasoning/topping-liquid",
         "soup": "expandedfoods:item/seasoning/topping-liquid",
         "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
-      }
+      },
+      "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
     },
     "side": "server",
     "file": "aculinaryartillery:itemtypes/liquid/eggwhite.json"
@@ -30,7 +31,8 @@
         "porridge": "expandedfoods:item/seasoning/topping-liquid",
         "soup": "expandedfoods:item/seasoning/topping-liquid",
         "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
-      }
+      },
+      "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
     },
     "side": "server",
     "file": "aculinaryartillery:itemtypes/liquid/eggyolk.json"
@@ -48,7 +50,8 @@
         "porridge": "expandedfoods:item/seasoning/topping-liquid",
         "soup": "expandedfoods:item/seasoning/topping-liquid",
         "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
-      }
+      },
+      "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
     },
     "side": "server",
     "file": "aculinaryartillery:itemtypes/liquid/eggyolkfull.json"

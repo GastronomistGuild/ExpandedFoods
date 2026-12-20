@@ -61,7 +61,8 @@
         "porridge": "expandedfoods:item/seasoning/topping-liquid",
         "scrambledeggs": "expandedfoods:item/seasoning/topping-liquid",
         "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
-      }
+      },
+      "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
     },
     "side": "server",
     "file": "game:itemtypes/liquid/honeyportion.json"

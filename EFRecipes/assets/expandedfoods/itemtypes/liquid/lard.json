@@ -29,7 +29,8 @@
                 "porridge": "expandedfoods:item/seasoning/topping-liquid",
                 "scrambledeggs": "expandedfoods:item/seasoning/topping-liquid",
                 "vegetablestew": "expandedfoods:item/seasoning/topping-liquid"
-            }
+            },
+            "shapeLoc": "expandedfoods:item/seasoning/topping-liquid"
         }
     },
     "shape": { "base": "game:item/liquid" },

@@ -61,6 +61,7 @@
             "shapeLocByRecipeCode": {
               "porridge": "expandedfoods:item/seasoning/topping-liquid"
             },
+            "shapeLoc": "expandedfoods:item/seasoning/topping-liquid",
             "textureLoc": "game:item/gelatin/{type}"
         }
 	},
