@@ -97,7 +97,19 @@
       			"expandedfoods:treesyrupportion-*" : { "satiety": 7.2, "health": 0.1, "foodcategory": "Fruit" }, 
       			"expandedfoods:foodoilportion-*" : { "satiety": 4.5, "health": 0.1, "foodcategory": "Vegetable" }
 			}
-		}
+		},
+        "seasoningPropsByType": {
+          "*-sauce": {
+            "recipeCodes": [ "porridge" ],
+            "sound": "game:sounds/effect/squish2.ogg",
+            "isLiquid": true,
+            "portionSizeLitres": 0.1,
+            "shapeLocByRecipeCode": {
+              "porridge": "expandedfoods:item/seasoning/topping-liquid"
+            },
+            "shapeLoc": "expandedfoods:item/seasoning/topping-liquid",
+          }
+        }
 	},
     "shape": { "base": "aculinaryartillery:item/goop" },
 	"texture": { "base": "item/food/peanut/{type}" },

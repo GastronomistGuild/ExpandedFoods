@@ -138,7 +138,7 @@ EF: Preserves Module begins...
 
 
 2.0.0-dev.20
-- Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt, breadcrumbs, peanuts, dried/normal fruit) [WIP! Nutrition balancing will come in the next update!]
+- Seasoning system added (for broths, sauces, oils, syrups, lard, milks, alcohols, liquid eggs, honey, salt, breadcrumbs, peanuts, dried/normal fruit, peanut sauce) [WIP! Nutrition balancing will come in the next update!]
 - Dried numnums/cactus fruit removed from EF until 1.23 arrives
 - Topping & salt ingredient slots removed from scrambled eggs & soup recipe patches
 - Compatibility meal patches updated with new slots
